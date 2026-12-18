@@ -1,0 +1,27 @@
+{
+  "name": "web-search-mcp",
+  "version": "1.0.0",
+  "description": "MCP server: Brave web search + Jina Reader page fetch",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  },
+  "type": "module",
+  "bin": {
+    "web-search-mcp": "dist/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
